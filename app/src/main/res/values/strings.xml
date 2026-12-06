@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">StreamBox</string>
+    <string name="action_stop_network">Stop Network</string>
+    <string name="action_open_browser">Open in Browser</string>
+    <string name="notif_channel_server_name">Offline Video Server</string>
+    <string name="notif_channel_server_desc">Keeps the local wireless video server running</string>
+    <string name="notif_channel_devices_name">Connected Device Alerts</string>
+    <string name="notif_channel_devices_desc">Alerts when a new device joins your offline video network</string>
+</resources>

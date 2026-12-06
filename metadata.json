@@ -1,0 +1,6 @@
+{
+  "name": "StreamBox",
+  "description": "Offline wireless video streaming server and admin studio for sharing local videos over Wi-Fi without internet",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
